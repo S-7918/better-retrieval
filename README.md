@@ -42,3 +42,6 @@ A hybrid document retrieval pipeline and evaluation harness comparing dense sema
 ## Notes & Troubleshooting
 
 - If `BAAI/bge-reranker-v2-m3` is slow to download or constrained by memory, switch `reranker_model` in `retrieval.py` to a lighter multilingual cross-encoder (such as `cross-encoder/mmarco-mMiniLMv2-L12-H384-v1`) and record any blockers in `benchmark.md`.
+
+## Evaluation Deliverable
+- Verified Hit Rate@3 comparison across Baseline, Hybrid (BM25 + RRF), and Cross-Encoder reranking on 10 Tamil/English queries in enchmark.md.
